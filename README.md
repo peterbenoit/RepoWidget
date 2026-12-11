@@ -20,12 +20,12 @@ A professional GitHub repository display widget for showcasing repositories on a
 
 ## Demo & Examples
 
-Visit [repowidget.com](https://repowidget.com/) to see RepoWidget in action.
+Visit [repowidget.vercel.app](https://repowidget.vercel.app/) to see RepoWidget in action.
 
 ### Example Use Cases
 
--   [Code Examples](https://www.repowidget.com/examples/code-examples/) - Examples of how you can use RepoWidget
--   [Live Demo](https://www.repowidget.com/examples/demo/) - Test out your configuration here
+-   [Code Examples](https://repowidget.vercel.app/examples/code-examples/) - Examples of how you can use RepoWidget
+-   [Live Demo](https://repowidget.vercel.app/examples/demo/) - Test out your configuration here
 
 
 ## Quick Start
@@ -124,7 +124,7 @@ createRepoWidget({
 
 ## API Reference
 
-For complete API documentation, visit our [API Reference](https://repowidget.vercel.app/api.html).
+For complete API documentation, visit our [API Reference](https://repowidget.vercel.app/api/reference/).
 
 ## Using with GitHub API Token (for higher rate limits)
 
