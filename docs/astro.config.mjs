@@ -3,7 +3,7 @@ import { defineConfig } from 'astro/config';
 import starlight from '@astrojs/starlight';
 
 export default defineConfig({
-	site: 'https://www.repowidget.com',
+	site: 'https://repowidget.vercel.app',
 	integrations: [
 		starlight({
 			title: 'RepoWidget',
